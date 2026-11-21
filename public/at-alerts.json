@@ -5,10 +5,25 @@
   "sourceName": "AGES (Agentur für Gesundheit und Ernährungssicherheit)",
   "sourceUrl": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe?tx_agesrecall_pi1%5Bcat%5D=8&cHash=b220fb2a107682df91cd9b410621f748",
   "providerId": "AT_AGES",
-  "generatedAt": "2026-11-14T01:03:21.644Z",
+  "generatedAt": "2026-11-21T16:23:41.200Z",
   "updatedBy": "update-at.mjs",
-  "alertCount": 53,
+  "alertCount": 54,
   "alerts": [
+    {
+      "id": "at-gurkerl-yutto-pinienkerne-50-g",
+      "title": "Gurkerl Yutto Pinienkerne 50 g",
+      "productName": "Gurkerl Yutto Pinienkerne 50 g",
+      "brand": "VELKÁ PECKA s.r.o.",
+      "hazardType": "microbiological",
+      "hazardDescription": null,
+      "batchNumbers": [],
+      "eans": [],
+      "publishedAt": "2026-11-21",
+      "sourceUrl": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/gurkerl-yutto-pinienkerne-50-g",
+      "source": "ages.at",
+      "region": "AT",
+      "foodCategory": "food"
+    },
     {
       "id": "at-finis-feinstes-bio-weizenkeime-150g",
       "title": "Fini's Feinstes Bio-Weizenkeime (150g)",
