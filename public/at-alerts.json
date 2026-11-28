@@ -5,9 +5,9 @@
   "sourceName": "AGES (Agentur für Gesundheit und Ernährungssicherheit)",
   "sourceUrl": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe?tx_agesrecall_pi1%5Bcat%5D=8&cHash=b220fb2a107682df91cd9b410621f748",
   "providerId": "AT_AGES",
-  "generatedAt": "2026-11-21T16:23:41.200Z",
+  "generatedAt": "2026-11-28T02:57:42.745Z",
   "updatedBy": "update-at.mjs",
-  "alertCount": 54,
+  "alertCount": 53,
   "alerts": [
     {
       "id": "at-gurkerl-yutto-pinienkerne-50-g",
@@ -795,23 +795,6 @@
       "eans": [],
       "publishedAt": "2025-06-25",
       "sourceUrl": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/gourmet-celebi-haselnusscreme-300g",
-      "source": "ages.at",
-      "region": "AT",
-      "foodCategory": "food"
-    },
-    {
-      "id": "at-billa-immer-gut-chili-cheese-nuggets-250g",
-      "title": "BILLA IMMER GUT CHILI CHEESE NUGGETS 250G",
-      "productName": "BILLA IMMER GUT CHILI CHEESE NUGGETS 250G",
-      "brand": "GoodLife Foods Boxtel",
-      "hazardType": "physical",
-      "hazardDescription": null,
-      "batchNumbers": [
-        "L5069"
-      ],
-      "eans": [],
-      "publishedAt": "2025-04-10",
-      "sourceUrl": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/billa-immer-gut-chili-cheese-nuggets-250g",
       "source": "ages.at",
       "region": "AT",
       "foodCategory": "food"
