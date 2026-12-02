@@ -5,9 +5,9 @@
   "sourceName": "AGES (Agentur für Gesundheit und Ernährungssicherheit)",
   "sourceUrl": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe?tx_agesrecall_pi1%5Bcat%5D=8&cHash=b220fb2a107682df91cd9b410621f748",
   "providerId": "AT_AGES",
-  "generatedAt": "2026-11-28T02:57:42.745Z",
+  "generatedAt": "2026-12-02T06:10:04.066Z",
   "updatedBy": "update-at.mjs",
-  "alertCount": 53,
+  "alertCount": 52,
   "alerts": [
     {
       "id": "at-gurkerl-yutto-pinienkerne-50-g",
@@ -643,23 +643,6 @@
       "eans": [],
       "publishedAt": "2026-01-12",
       "sourceUrl": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/despar-premium-pistaziencreme-200g",
-      "source": "ages.at",
-      "region": "AT",
-      "foodCategory": "food"
-    },
-    {
-      "id": "at-sapori-amaretti-175-gramm",
-      "title": "Sapori Amaretti 175 Gramm",
-      "productName": "Sapori Amaretti 175 Gramm",
-      "brand": "H.M. Weihs GmbH",
-      "hazardType": "microbiological",
-      "hazardDescription": null,
-      "batchNumbers": [
-        "L355122 1"
-      ],
-      "eans": [],
-      "publishedAt": "2025-12-04",
-      "sourceUrl": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/sapori-amaretti-175-gramm",
       "source": "ages.at",
       "region": "AT",
       "foodCategory": "food"
