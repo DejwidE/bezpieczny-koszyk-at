@@ -5,10 +5,27 @@
   "sourceName": "AGES (Agentur für Gesundheit und Ernährungssicherheit)",
   "sourceUrl": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe?tx_agesrecall_pi1%5Bcat%5D=8&cHash=b220fb2a107682df91cd9b410621f748",
   "providerId": "AT_AGES",
-  "generatedAt": "2026-12-02T06:10:04.066Z",
+  "generatedAt": "2026-12-07T22:08:56.768Z",
   "updatedBy": "update-at.mjs",
-  "alertCount": 52,
+  "alertCount": 53,
   "alerts": [
+    {
+      "id": "at-happy-harvest-express-bulgur-quinoa",
+      "title": "Happy Harvest Express Bulgur & Quinoa",
+      "productName": "Happy Harvest Express Bulgur & Quinoa",
+      "brand": "BLM Prod.- u. Vertriebsges. mbH & Co. KG",
+      "hazardType": "microbiological",
+      "hazardDescription": null,
+      "batchNumbers": [
+        "63419"
+      ],
+      "eans": [],
+      "publishedAt": "2026-12-07",
+      "sourceUrl": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/happy-harvest-express-bulgur-quinoa",
+      "source": "ages.at",
+      "region": "AT",
+      "foodCategory": "food"
+    },
     {
       "id": "at-gurkerl-yutto-pinienkerne-50-g",
       "title": "Gurkerl Yutto Pinienkerne 50 g",
