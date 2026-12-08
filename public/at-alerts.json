@@ -5,9 +5,9 @@
   "sourceName": "AGES (Agentur für Gesundheit und Ernährungssicherheit)",
   "sourceUrl": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe?tx_agesrecall_pi1%5Bcat%5D=8&cHash=b220fb2a107682df91cd9b410621f748",
   "providerId": "AT_AGES",
-  "generatedAt": "2026-12-07T22:08:56.768Z",
+  "generatedAt": "2026-12-08T20:53:19.476Z",
   "updatedBy": "update-at.mjs",
-  "alertCount": 53,
+  "alertCount": 52,
   "alerts": [
     {
       "id": "at-happy-harvest-express-bulgur-quinoa",
@@ -467,23 +467,6 @@
       "eans": [],
       "publishedAt": "2026-06-09",
       "sourceUrl": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/billa-immer-gut-8-kraeuter-50g",
-      "source": "ages.at",
-      "region": "AT",
-      "foodCategory": "food"
-    },
-    {
-      "id": "at-fairhof-chicken-wings-500-g-fairhof-gewuerzte-huehner-unterkeulen-400-g",
-      "title": "FairHOF Chicken Wings, 500 g, FairHOF Gewürzte Hühner Unterkeulen, 400 g",
-      "productName": "FairHOF Chicken Wings, 500 g, FairHOF Gewürzte Hühner Unterkeulen, 400 g",
-      "brand": "Hubers Landhendl GmbH",
-      "hazardType": "microbiological",
-      "hazardDescription": null,
-      "batchNumbers": [
-        "6152007"
-      ],
-      "eans": [],
-      "publishedAt": "2026-06-03",
-      "sourceUrl": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/fairhof-chicken-wings-500-g-fairhof-gewuerzte-huehner-unterkeulen-400-g",
       "source": "ages.at",
       "region": "AT",
       "foodCategory": "food"
