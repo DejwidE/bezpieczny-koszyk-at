@@ -5,10 +5,27 @@
   "sourceName": "AGES (Agentur für Gesundheit und Ernährungssicherheit)",
   "sourceUrl": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe?tx_agesrecall_pi1%5Bcat%5D=8&cHash=b220fb2a107682df91cd9b410621f748",
   "providerId": "AT_AGES",
-  "generatedAt": "2026-12-08T20:53:19.476Z",
+  "generatedAt": "2026-12-22T16:11:13.172Z",
   "updatedBy": "update-at.mjs",
-  "alertCount": 52,
+  "alertCount": 53,
   "alerts": [
+    {
+      "id": "at-fair-zum-tier-polnische-spezial-in-scheiben-100g",
+      "title": "Fair zum Tier Polnische Spezial in Scheiben 100g",
+      "productName": "Fair zum Tier Polnische Spezial in Scheiben 100g",
+      "brand": "Rewe Austria Fleischwaren GmbH",
+      "hazardType": "microbiological",
+      "hazardDescription": null,
+      "batchNumbers": [
+        "V-EAN/GTIN-Nr: 9010437055444"
+      ],
+      "eans": [],
+      "publishedAt": "2026-12-22",
+      "sourceUrl": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/fair-zum-tier-polnische-spezial-in-scheiben-100g",
+      "source": "ages.at",
+      "region": "AT",
+      "foodCategory": "food"
+    },
     {
       "id": "at-happy-harvest-express-bulgur-quinoa",
       "title": "Happy Harvest Express Bulgur & Quinoa",
