@@ -5,10 +5,27 @@
   "sourceName": "AGES (Agentur für Gesundheit und Ernährungssicherheit)",
   "sourceUrl": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe?tx_agesrecall_pi1%5Bcat%5D=8&cHash=b220fb2a107682df91cd9b410621f748",
   "providerId": "AT_AGES",
-  "generatedAt": "2026-12-22T16:11:13.172Z",
+  "generatedAt": "2026-12-23T16:00:16.235Z",
   "updatedBy": "update-at.mjs",
-  "alertCount": 53,
+  "alertCount": 54,
   "alerts": [
+    {
+      "id": "at-sizin-barbunya-kidneybohnen-800-g",
+      "title": "Sizin BARBUNYA (Kidneybohnen) 800 g",
+      "productName": "Sizin BARBUNYA (Kidneybohnen) 800 g",
+      "brand": "Sizin Foods GmbH",
+      "hazardType": "physical",
+      "hazardDescription": null,
+      "batchNumbers": [
+        "B0003"
+      ],
+      "eans": [],
+      "publishedAt": "2026-12-23",
+      "sourceUrl": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/sizin-barbunya-kidneybohnen-800-g",
+      "source": "ages.at",
+      "region": "AT",
+      "foodCategory": "food"
+    },
     {
       "id": "at-fair-zum-tier-polnische-spezial-in-scheiben-100g",
       "title": "Fair zum Tier Polnische Spezial in Scheiben 100g",
