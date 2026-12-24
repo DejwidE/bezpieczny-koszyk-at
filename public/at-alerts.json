@@ -5,9 +5,9 @@
   "sourceName": "AGES (Agentur für Gesundheit und Ernährungssicherheit)",
   "sourceUrl": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe?tx_agesrecall_pi1%5Bcat%5D=8&cHash=b220fb2a107682df91cd9b410621f748",
   "providerId": "AT_AGES",
-  "generatedAt": "2026-12-23T16:00:16.235Z",
+  "generatedAt": "2026-12-24T00:51:40.440Z",
   "updatedBy": "update-at.mjs",
-  "alertCount": 54,
+  "alertCount": 53,
   "alerts": [
     {
       "id": "at-sizin-barbunya-kidneybohnen-800-g",
@@ -861,23 +861,6 @@
       "eans": [],
       "publishedAt": "2024-10-23",
       "sourceUrl": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/nutrigold-royal-quinoa-500g",
-      "source": "ages.at",
-      "region": "AT",
-      "foodCategory": "food"
-    },
-    {
-      "id": "at-darbo-70-fruchtreich-gartenerdbeere-200-g",
-      "title": "Darbo 70% Fruchtreich Gartenerdbeere 200 g",
-      "productName": "Darbo 70% Fruchtreich Gartenerdbeere 200 g",
-      "brand": "A. Darbo AG",
-      "hazardType": "microbiological",
-      "hazardDescription": null,
-      "batchNumbers": [
-        "MHD 21.06.2026 L 173 4; MHD 24.06.2026 L 176 4"
-      ],
-      "eans": [],
-      "publishedAt": "2024-09-06",
-      "sourceUrl": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/darbo-70-fruchtreich-gartenerdbeere-200-g",
       "source": "ages.at",
       "region": "AT",
       "foodCategory": "food"
